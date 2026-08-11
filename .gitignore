@@ -1,0 +1,16 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+frontend/.env.local
+
+# Python / FastAPI
+__pycache__/
+*.pyc
+venv/
+.venv/
+backend/.env
+
+# Editors / OS
+.DS_Store
+*.log
